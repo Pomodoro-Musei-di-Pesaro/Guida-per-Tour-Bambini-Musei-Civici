@@ -6078,14 +6078,14 @@
       "uniques": 11
     },
     {
-      "timestamp": "2026-11-28T00:00:00Z",
-      "count": 7,
-      "uniques": 5
-    },
-    {
       "timestamp": "2026-11-29T00:00:00Z",
       "count": 5,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-11-28T00:00:00Z",
+      "count": 7,
+      "uniques": 5
     },
     {
       "timestamp": "2026-11-30T00:00:00Z",
